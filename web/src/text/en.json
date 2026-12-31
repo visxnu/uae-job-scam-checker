@@ -7,7 +7,7 @@
   "messageLabel": "Job message (in English)",
   "privacy": "We check your message and then forget it. We don't save it.",
   "askGemini": "Also ask Google Gemini to look",
-  "askGeminiDetail": "It can notice wording that our rules miss. Your message goes to Google, with emails, links and phone numbers hidden. Remove any names first.",
+  "askGeminiDetail": "It can notice wording that our rules miss. Your message goes to Google, with emails, links and phone numbers hidden. Google may use it to improve its products, so remove any names first.",
   "check": "Check message",
   "checking": "Checking…",
   "tryRisky": "Use a risky example",
