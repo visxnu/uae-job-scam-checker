@@ -4,6 +4,8 @@ Paste a UAE job ad, email or WhatsApp message and see its warning signs, each wi
 
 It shows warnings. It never decides that a company is a scam, and "no signs found" does not mean a message is safe.
 
+**[Live demo](https://uae-job-scam-checker.onrender.com)**. It sleeps when nobody uses it, so the first visit can take about a minute.
+
 ![A made-up risky message with seven marked warning signs](docs/result.png)
 
 **Stack:** Python · FastAPI · React · Google Gemini (optional) · Docker · GitHub Actions
@@ -50,7 +52,12 @@ message ──► clean the text ──► split into sentences ──► 14 sig
 
 The first row is the honest one. **The rules miss about 4 in 10 risky messages when the wording is new.** The practice score is perfect only because I fixed the rules until it was. The test sets are small and made up, so real messages may give different results.
 
-This is why the optional Gemini step exists. Its effect has not been measured yet.
+This is why the optional Gemini step exists. On 31 December 2026 I tried it on the live app with 10 of the unseen messages:
+
+- It found the right sign in **all 8** risky messages where the rules had found nothing.
+- It gave a false alarm on **1 of the 2** normal messages I tried. "If you are on a visit visa, we will apply for your work permit before you start" is correct and legal, but Gemini marked it as working on a visit visa.
+
+So Gemini finds more, and it can also warn too much. Ten messages are too few to give a rate.
 
 ## Run it
 
@@ -72,7 +79,7 @@ Open http://127.0.0.1:8000 for the page and http://127.0.0.1:8000/docs for the A
 docker build -t scam-checker . ; docker run -p 8000:8000 scam-checker
 ```
 
-To put it online, [deploy it on Render](https://render.com/deploy?repo=https://github.com/visxnu/uae-job-scam-checker) with the settings in [render.yaml](render.yaml).
+To run your own copy online, [deploy it on Render](https://render.com/deploy?repo=https://github.com/visxnu/uae-job-scam-checker) with the settings in [render.yaml](render.yaml).
 
 ## Limits
 
@@ -84,6 +91,6 @@ To put it online, [deploy it on Render](https://render.com/deploy?repo=https://g
 
 ## Next steps
 
-- [ ] Measure how many more signs Gemini finds on the unseen messages
+- [ ] Measure Gemini's false alarms on all the normal messages
 - [ ] Collect real messages, with permission and personal details removed, and train a small classifier
 - [ ] Read messages written in Arabic, Hindi and Malayalam
