@@ -1,0 +1,12 @@
+# Render Blueprint. The Gemini key is optional and is typed into Render, never stored here.
+services:
+  - type: web
+    name: uae-job-scam-checker
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false

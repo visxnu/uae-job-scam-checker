@@ -1,0 +1,59 @@
+{
+  "languageName": "English",
+  "language": "Language",
+  "name": "UAE Job Scam Checker",
+  "title": "Check a job message before you reply",
+  "intro": "Paste a UAE job ad, email or WhatsApp message. You will see the warning signs in it and the reason for each one.",
+  "messageLabel": "Job message (in English)",
+  "privacy": "We check your message and then forget it. We don't save it.",
+  "askGemini": "Also ask Google Gemini to look",
+  "askGeminiDetail": "It can notice wording that our rules miss. Your message goes to Google, with emails, links and phone numbers hidden. Remove any names first.",
+  "check": "Check message",
+  "checking": "Checking…",
+  "tryRisky": "Use a risky example",
+  "tryNormal": "Use a normal example",
+  "failed": "The message was not checked. Check your internet connection and try again.",
+  "yourMessage": "Your message with the warning signs marked",
+  "back": "Change message",
+  "verdict": {
+    "high": { "title": "Stop and check before you reply", "text": "This message asks for something that UAE job seekers are warned about. Don't send money, codes or documents until you have checked it." },
+    "medium": { "title": "Be careful with this message", "text": "Some parts need checking. A real employer can also write like this, so ask questions before you share anything." },
+    "low": { "title": "A small thing to check", "text": "This alone does not mean there is a problem, but check who sent the message." },
+    "none": { "title": "We found no warning signs", "text": "This does not mean the message is safe. We can miss signs, so still check the offer." },
+    "unreadable": { "title": "We can't read this message", "text": "We can only check messages written in English. Translate it to English and paste it again." }
+  },
+  "partlyUnreadable": "Part of this message is not in English, so we could not check all of it.",
+  "geminiUnavailable": "Gemini could not look at this message, so you only see what our rules found.",
+  "reasonsTitle": "What we noticed",
+  "foundByGemini": "Noticed by Gemini.",
+  "source": {
+    "mohre": "Warning from the UAE labour ministry (MoHRE), in Gulf News",
+    "u.ae": "Advice from the UAE government portal",
+    "general": "Common safety advice, not an official UAE rule"
+  },
+  "signs": {
+    "pay_fee": { "title": "It asks you to pay", "why": "In the UAE, the employer pays the cost of hiring you. Don't pay for a job, visa, training or interview, even if they promise to return the money." },
+    "bank_details": { "title": "It asks for your bank or card details", "why": "An employer needs your bank account only to pay your salary, after you have a real contract. Nobody needs your card number to hire you." },
+    "open_account": { "title": "It asks you to open a bank account", "why": "Criminals can use an account in your name to move stolen money. You could be held responsible." },
+    "move_money": { "title": "It asks you to receive or pass on money", "why": "Moving money for other people through your account can make you part of a crime, even if you did not know." },
+    "secret_code": { "title": "It asks for a password or code", "why": "These codes open your bank, phone or government accounts. Never share them with anyone." },
+    "visit_visa_work": { "title": "It says you can work on a visit visa", "why": "A visit or tourist visa does not allow you to work. You could get a fine and legal problems." },
+    "link_disguised": { "title": "It has a link that hides who owns it", "why": "The link uses numbers, unusual letters or a government name on another site. Real UAE government sites end in .gov.ae." },
+    "chat_only": { "title": "It gives only a chat app to contact them", "why": "Ask for a company email, office address and phone number that you can check yourself." },
+    "instant_job": { "title": "It promises a job or visa too easily", "why": "Real employers want to talk to you first. Nobody can guarantee a job or visa before that." },
+    "easy_money": { "title": "It promises high pay for easy work", "why": "Very high pay for little work or experience is a common way to get your attention." },
+    "identity_papers": { "title": "It asks for your passport or Emirates ID", "why": "A real employer needs these for your visa. Send them only after you have checked the company and the offer." },
+    "link_short": { "title": "It has a short link", "why": "A short link hides where it will take you. Ask for the full link." },
+    "free_email": { "title": "It uses a free email address", "why": "Some small companies do this, but anyone can make such an address. Look for the company's own website and email." },
+    "pressure": { "title": "It pushes you to act fast", "why": "Pressure stops you from checking. A real employer gives you time to read and ask questions." }
+  },
+  "nextTitle": "What to do next",
+  "next": [
+    "Check the offer letter in the MOHRE UAE app or website, or call 600590000. A real offer has a reference number.",
+    "Find the company's website yourself, and use the phone number there to ask about the job.",
+    "Don't send money, codes or documents while you are checking.",
+    "If you already sent money or card details, call your bank now and report it to the police."
+  ],
+  "officialTips": "Read the official UAE tips",
+  "limits": "This tool shows warning signs. It can miss some and it can be wrong, and it never decides that a company is a scam. It is a personal project, not a government service."
+}

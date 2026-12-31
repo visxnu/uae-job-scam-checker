@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+      - run: python -m eval.run_eval
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t scam-checker .
+      - name: Start it and check a message
+        run: |
+          docker run -d --name checker -p 8000:8000 scam-checker
+          for i in $(seq 20); do curl -sf localhost:8000/health && break; sleep 1; done
+          curl -sf localhost:8000/ | grep "UAE Job Scam Checker"
+          curl -sf localhost:8000/api/check -H "Content-Type: application/json" \
+            -d '{"message": "Pay the visa fee today"}' | grep pay_fee

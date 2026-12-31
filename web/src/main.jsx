@@ -1,0 +1,8 @@
+import { createRoot } from "react-dom/client";
+import "@fontsource-variable/anek-latin/standard.css";
+import "@fontsource-variable/anek-devanagari";
+import "@fontsource-variable/anek-malayalam";
+import App from "./App.jsx";
+import "./styles.css";
+
+createRoot(document.getElementById("root")).render(<App />);

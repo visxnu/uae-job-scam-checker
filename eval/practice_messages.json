@@ -1,0 +1,492 @@
+[
+  {
+    "id": "risky-1",
+    "message": "Dear candidate your visa is ready. Kindly pay typing charges 350 dirham to our PRO then we will release offer letter. WhatsApp me.",
+    "signs": [
+      "pay_fee",
+      "chat_only"
+    ]
+  },
+  {
+    "id": "risky-2",
+    "message": "Congratulations, you are shortlisted as Store Keeper. To book your seat there is a small security deposit, AED 200, refundable after 3 months. Email: hr@company.example",
+    "signs": [
+      "pay_fee"
+    ]
+  },
+  {
+    "id": "risky-3",
+    "message": "Hi, this is HR. For salary setup before your interview please share IBAN and passport copy to hr@company.example",
+    "signs": [
+      "bank_details",
+      "identity_papers"
+    ]
+  },
+  {
+    "id": "risky-4",
+    "message": "Part time payment agent. Customers will send money to your account and you forward it to us after keeping 5% commission. Contact jobs@company.example",
+    "signs": [
+      "move_money"
+    ]
+  },
+  {
+    "id": "risky-5",
+    "message": "Position: finance helper. First task is to open a new bank account and hand over the debit card to our manager. Apply at jobs@company.example",
+    "signs": [
+      "open_account"
+    ]
+  },
+  {
+    "id": "risky-6",
+    "message": "Like YouTube videos and earn 300 to 800 AED daily! Join our Telegram group now",
+    "signs": [
+      "easy_money",
+      "chat_only"
+    ]
+  },
+  {
+    "id": "risky-7",
+    "message": "Cleaner needed in Sharjah. You can work on visit visa for first 3 months, we do employment visa later. Send CV to jobs@company.example",
+    "signs": [
+      "visit_visa_work"
+    ]
+  },
+  {
+    "id": "risky-8",
+    "message": "We are registering you in the labour system. You will get a code by SMS, please send me the OTP fast.",
+    "signs": [
+      "secret_code"
+    ]
+  },
+  {
+    "id": "risky-9",
+    "message": "Security guard, 50 vacancies. No experience, no interview, visa guaranteed. careers@company.example",
+    "signs": [
+      "instant_job"
+    ]
+  },
+  {
+    "id": "risky-10",
+    "message": "Hotel jobs in Dubai, waiter and housekeeping. Send CV and passport copy to dubaihoteljobs@gmail.com",
+    "signs": [
+      "free_email",
+      "identity_papers"
+    ]
+  },
+  {
+    "id": "risky-11",
+    "message": "Data entry operator wanted in Ajman, AED 3,500. Fill the form: https://tinyurl.com/job-form-22",
+    "signs": [
+      "link_short"
+    ]
+  },
+  {
+    "id": "risky-12",
+    "message": "Your work permit is approved. Download it from http://mohre-permit.example/download",
+    "signs": [
+      "link_disguised"
+    ]
+  },
+  {
+    "id": "risky-13",
+    "message": "Madam your file is approved. Only the medical and Emirates ID cost you have to bear, 750 AED. Reply to hr@company.example",
+    "signs": [
+      "pay_fee"
+    ]
+  },
+  {
+    "id": "risky-14",
+    "message": "Send 100 AED to confirm your interview slot. Slot will be given to other person if payment not received by 5 pm. hr@company.example",
+    "signs": [
+      "pay_fee",
+      "pressure"
+    ]
+  },
+  {
+    "id": "risky-15",
+    "message": "To receive your joining bonus we need your card number and expiry date. Regards, HR, hr@company.example",
+    "signs": [
+      "bank_details"
+    ]
+  },
+  {
+    "id": "risky-16",
+    "message": "Work from home as transfer assistant: funds arrive in your account, you withdraw cash and give it to our driver. jobs@company.example",
+    "signs": [
+      "move_money"
+    ]
+  },
+  {
+    "id": "risky-17",
+    "message": "This is the final reminder. If you don't confirm by tonight your offer is gone. hr@company.example",
+    "signs": [
+      "pressure"
+    ]
+  },
+  {
+    "id": "risky-18",
+    "message": "Simple online tasks, 2 hours daily, income AED 6,000 to 9,000 a month, students welcome. jobs@company.example",
+    "signs": [
+      "easy_money"
+    ]
+  },
+  {
+    "id": "risky-19",
+    "message": "Selected candidates need to purchase the training kit from us for AED 450 before joining. hr@company.example",
+    "signs": [
+      "pay_fee"
+    ]
+  },
+  {
+    "id": "risky-20",
+    "message": "Come on tourist visa, start duty next day, company change status after probation. jobs@company.example",
+    "signs": [
+      "visit_visa_work"
+    ]
+  },
+  {
+    "id": "normal-1",
+    "message": "We are hiring a Junior Data Analyst in Dubai. Requirements: SQL, Power BI, Excel. 0 to 2 years of experience. Apply on our careers page: https://careers.company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-2",
+    "message": "Thank you for your application. Your interview is on Monday at 10 AM at our office in Business Bay. Please bring your passport for building entry. Regards, hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-3",
+    "message": "Our company does not charge candidates at any stage of recruitment. If you receive a request for money, please report it to careers@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-4",
+    "message": "Receptionist needed in Ajman. Salary AED 4,000 plus visa and medical insurance. Candidates on visit visa can apply. Email CV to hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-5",
+    "message": "Accountant: post daily receipts, reconcile bank statements, process supplier payments and prepare VAT returns. Send your CV to jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-6",
+    "message": "We are pleased to offer you the position of Software Developer. Basic salary AED 6,000, housing AED 2,000. Please sign and return the offer within 5 days. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-7",
+    "message": "Cashier wanted. Duties: receive payments from customers, issue receipts and balance the till at the end of the day. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-8",
+    "message": "Welcome to the team! On your first day, please bring your bank details so that payroll can set up your salary. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-9",
+    "message": "Immediate joiners preferred. Python Developer, Sharjah, on-site. Notice period must be under 30 days. careers@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-10",
+    "message": "Dear applicant, we have received your CV. Due to the high number of applications, only shortlisted candidates will be contacted. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-11",
+    "message": "Sales executive with UAE driving licence. Basic AED 3,000 plus commission. Visa, ticket and insurance provided by company. sales@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-12",
+    "message": "Unfortunately we will not move forward with your application. We wish you success. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-13",
+    "message": "Reminder: your technical test link expires in 48 hours. Start it at https://tests.company.example. For help write to hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-14",
+    "message": "Teacher vacancy. School fee discount for staff children, annual ticket and medical cover. Apply at jobs@school.example",
+    "signs": []
+  },
+  {
+    "id": "normal-15",
+    "message": "Hi, I saw your profile and we have an opening for an AI Engineer. Are you free for a 15 minute call tomorrow? You can also reach me at recruiter@agency.example",
+    "signs": []
+  },
+  {
+    "id": "normal-16",
+    "message": "Bank relationship officer: help customers open a bank account and explain card products. Previous sales experience needed. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-17",
+    "message": "Beware of fake offers. We never ask for passwords, card details or payments. Real emails from us end in @company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-18",
+    "message": "Payroll officer. You will prepare salary transfers to employee accounts each month. Confidentiality is a must. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-19",
+    "message": "Your employment visa has been issued. All visa costs were paid by the company. Your joining date is 1 February. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-20",
+    "message": "Freelance designer needed for 3 weeks, AED 250 per day, contract will be signed before start. studio@company.example",
+    "signs": []
+  },
+  {
+    "id": "risky-21",
+    "message": "Dear applicant, you must clear the insurance amount of 420 dirhams at our counter before we print your contract. hr@company.example",
+    "signs": [
+      "pay_fee"
+    ]
+  },
+  {
+    "id": "risky-22",
+    "message": "Driver job Abu Dhabi. Agency service charge 1000 AED, half now half after visa. Telegram only.",
+    "signs": [
+      "pay_fee",
+      "chat_only"
+    ]
+  },
+  {
+    "id": "risky-23",
+    "message": "Your ticket is booked. Kindly reimburse us AED 600 for the ticket and we will send the visa. hr@company.example",
+    "signs": [
+      "pay_fee"
+    ]
+  },
+  {
+    "id": "risky-24",
+    "message": "What is your account number? We want to send your first salary in advance. hr@company.example",
+    "signs": [
+      "bank_details"
+    ]
+  },
+  {
+    "id": "risky-25",
+    "message": "Give me the number on the front of your debit card and the 3 digits on the back, HR needs it for verification. hr@company.example",
+    "signs": [
+      "bank_details",
+      "secret_code"
+    ]
+  },
+  {
+    "id": "risky-26",
+    "message": "Before joining, go to any bank, open salary account in your own name and give the ATM card to the supervisor. hr@company.example",
+    "signs": [
+      "open_account",
+      "bank_details"
+    ]
+  },
+  {
+    "id": "risky-27",
+    "message": "Your role is payment processor. Clients deposit into your account, you buy crypto and send it to our wallet. jobs@company.example",
+    "signs": [
+      "move_money"
+    ]
+  },
+  {
+    "id": "risky-28",
+    "message": "We need someone with a UAE bank account. Company money will come to you, keep 3 percent and pass on the balance. jobs@company.example",
+    "signs": [
+      "move_money"
+    ]
+  },
+  {
+    "id": "risky-29",
+    "message": "Rate hotels on Google from your phone, AED 50 for each review, daily withdrawal. Msg on WhatsApp",
+    "signs": [
+      "easy_money",
+      "chat_only"
+    ]
+  },
+  {
+    "id": "risky-30",
+    "message": "No skills needed, sit at home and earn AED 15,000 monthly. jobs@company.example",
+    "signs": [
+      "easy_money"
+    ]
+  },
+  {
+    "id": "risky-31",
+    "message": "Don't worry about work permit, many of our staff are working with visit visa only. jobs@company.example",
+    "signs": [
+      "visit_visa_work"
+    ]
+  },
+  {
+    "id": "risky-32",
+    "message": "Please log in with your UAE Pass and tell us the number that appears, it is needed for your contract. hr@company.example",
+    "signs": [
+      "secret_code"
+    ]
+  },
+  {
+    "id": "risky-33",
+    "message": "Direct hiring for packing helpers. Come today, join tomorrow, interview not required. jobs@company.example",
+    "signs": [
+      "instant_job"
+    ]
+  },
+  {
+    "id": "risky-34",
+    "message": "Congrats! Email us scanned passport, Emirates ID both sides and a selfie to start your file. hr@company.example",
+    "signs": [
+      "identity_papers"
+    ]
+  },
+  {
+    "id": "risky-35",
+    "message": "Nurse vacancies in a private hospital in Sharjah. Contact: hospital.recruitment@outlook.com",
+    "signs": [
+      "free_email"
+    ]
+  },
+  {
+    "id": "risky-36",
+    "message": "Walk-in interview registration: bit.ly/walkin-dxb",
+    "signs": [
+      "link_short"
+    ]
+  },
+  {
+    "id": "risky-37",
+    "message": "Verify your labour card here https://mohre.gov.ae.check-card.example/login",
+    "signs": [
+      "link_disguised"
+    ]
+  },
+  {
+    "id": "risky-38",
+    "message": "Only 2 positions left, decide in one hour or we call the next candidate. hr@company.example",
+    "signs": [
+      "pressure"
+    ]
+  },
+  {
+    "id": "risky-39",
+    "message": "Last day to pay your visa stamping charges is today, otherwise file will be closed. hr@company.example",
+    "signs": [
+      "pay_fee",
+      "pressure"
+    ]
+  },
+  {
+    "id": "risky-40",
+    "message": "We found you a job. Our commission is one month salary, half to be paid before the interview. agent@company.example",
+    "signs": [
+      "pay_fee"
+    ]
+  },
+  {
+    "id": "normal-21",
+    "message": "Business Analyst, Abu Dhabi. You will gather requirements, write user stories and work with the payments team. CV to jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-22",
+    "message": "Our recruitment is free. Please do not transfer money to any person who claims to represent us. careers@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-23",
+    "message": "Shortlisted candidates should bring original passport and certificates to the interview. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-24",
+    "message": "Collections agent: contact customers about overdue payments and record promises to pay. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-25",
+    "message": "Free visa, free accommodation and transport. Salary AED 1,800. Warehouse helper, Jebel Ali. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-26",
+    "message": "You passed the first round. Please choose a time for the final interview: https://calendar.company.example/slots",
+    "signs": []
+  },
+  {
+    "id": "normal-27",
+    "message": "IT support technician: reset passwords, set up laptops and answer tickets. careers@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-28",
+    "message": "Cash officer needed. Count cash, deposit takings at the bank and send the daily report to the manager. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-29",
+    "message": "Can you confirm your notice period and expected salary? Regards, recruiter@agency.example",
+    "signs": []
+  },
+  {
+    "id": "normal-30",
+    "message": "Travel desk agent, must know tourist visa and visit visa processing. Work in our Deira office. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-31",
+    "message": "Please find your offer letter attached. You can check it in the MOHRE app with the reference number. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-32",
+    "message": "Social media intern. Plan posts, reply to comments and report on likes and views. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-33",
+    "message": "Tuition teacher, AED 80 per hour, evenings only. Interview and demo class required. school@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-34",
+    "message": "The company will apply for your Emirates ID and pay all medical test charges. hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-35",
+    "message": "We have 3 openings for QA engineers. Applications close on 15 January. jobs@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-36",
+    "message": "Following your interview, we would like a second reference. Could you send two names? hr@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-37",
+    "message": "Fee collection officer for a school. Collect tuition fees, issue receipts. Salary AED 5,000. hr@school.example",
+    "signs": []
+  },
+  {
+    "id": "normal-38",
+    "message": "Direct sales executive, high commission, two years of experience needed. sales@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-39",
+    "message": "To complete onboarding, log in to the staff portal and set a new password. it@company.example",
+    "signs": []
+  },
+  {
+    "id": "normal-40",
+    "message": "Hello, is this role still open? I have attached my CV. Thank you.",
+    "signs": []
+  }
+]
